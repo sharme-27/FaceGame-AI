@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Face Mimic Game 🎭</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gameContainer">
+    <h1 class="title">🎭 Face Mimic Challenge 🎭</h1>
+    <p class="subtitle">Match the emoji with your expression!</p>
+
+    <button id="startBtn" class="btn">Start Game</button>
+    <video id="webcam" autoplay playsinline class="hidden webcam"></video>
+
+    <div id="expressionBox" class="hidden expression"></div>
+
+    <div id="progressContainer" class="hidden">
+      <div id="progressBar"></div>
+    </div>
+
+    <div id="videoBox" class="hidden">
+      <!-- 👇 GIF Result -->
+      <img id="resultVideo" src="" alt="Result GIF">
+    </div>
+
+    <div id="result" class="hidden"></div>
+    <button id="exitBtn" class="hidden btn exit">Exit</button>
+
+    <div id="qrContainer">
+      <p>📱 Scan to play on mobile</p>
+      <canvas id="qrCanvas"></canvas>
+    </div>
+  </div>
+
+  <!-- 🎉 Popup Modal -->
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <h2 id="popupMessage">You reacted like emojis!</h2>
+      <button id="popupOk" class="btn">OK</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/blazeface"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
